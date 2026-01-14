@@ -1,1 +1,2 @@
-* [Content management guide](./Content-Management)
+## Guides
+* [Decap CMS Editor Guide](./Content-Management)
