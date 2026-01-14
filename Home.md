@@ -1,1 +1,1 @@
-Welcome to the site wiki!
+* [Content management guide](./Content-Management)
