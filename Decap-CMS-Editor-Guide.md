@@ -1,5 +1,3 @@
-# Decap CMS Editor Guide
-
 This guide is for non-technical editors. It explains how to add or edit content in each Decap CMS collection and highlights which fields are required vs optional.
 
 ## Before you start
