@@ -1,1 +1,1 @@
-* [Decap CMS Editor Guide](./Content-Management)
+* [Decap CMS Editor Guide](./Decap-CMS-Editor-Guide)
